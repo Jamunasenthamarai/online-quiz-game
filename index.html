@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="quiz-box">
+        <h1>🎯 Online Quiz Game</h1>
+
+        <h3 id="progress"></h3>
+        <h2 id="question"></h2>
+
+        <div class="options">
+            <button id="btn0" onclick="checkAnswer(0)"></button>
+            <button id="btn1" onclick="checkAnswer(1)"></button>
+            <button id="btn2" onclick="checkAnswer(2)"></button>
+            <button id="btn3" onclick="checkAnswer(3)"></button>
+        </div>
+
+        <h3 id="score"></h3>
+        <button id="restart" onclick="restartQuiz()">Restart Quiz</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
